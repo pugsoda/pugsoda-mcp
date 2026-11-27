@@ -3,7 +3,7 @@
   "name": "com.pugsoda/pugsoda",
   "title": "PugSoda",
   "description": "Browse trending TikTok AI meme video templates, prices, photo tips, and direct upload links.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://pugsoda.com/docs/mcp",
   "remotes": [
     {
@@ -14,5 +14,21 @@
   "repository": {
     "url": "https://github.com/pugsoda/pugsoda-mcp",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/pugsoda/pugsoda-mcp/main/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    },
+    {
+      "src": "https://pugsoda.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ]
 }
