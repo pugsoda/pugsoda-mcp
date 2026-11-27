@@ -31,4 +31,4 @@ Read the catalog directly over HTTPS (no API key):
 
 - `GET https://pugsoda.com/llms.txt`
 - `GET https://pugsoda.com/templates.md`
-- Browse all templates at https://pugsoda.com/templates
+- Try any template in the browser (with a free first-frame preview on supported templates) at https://pugsoda.com/templates?utm_source=claude_skill or https://pugsoda.com/?utm_source=claude_skill
